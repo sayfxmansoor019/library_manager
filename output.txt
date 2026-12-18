@@ -1,0 +1,25 @@
+Library item descriptions:
+  Book: Courage To Be Disliked by Fumitake Koga and Ichiro Kishimi (ID 21)
+  Magazine: Vogue, issue 42 (ID 2)
+  DVD: Ice Age, 98 minutes (ID 3)
+
+Late fees for 3 days:
+  Courage To Be Disliked: Rs 6
+  Vogue: Rs 3
+  Ice Age: Rs 15
+
+Borrowing and error handling:
+Saif borrowed: Book: Courage To Be Disliked by Fumitake Koga and Ichiro Kishimi (ID 21)
+Could not borrow: 'Courage To Be Disliked' is already borrowed.
+Saif's borrowed titles: Courage To Be Disliked, Vogue, Ice Age
+Could not borrow: Saif has reached the borrowing limit of 3 items.
+
+Returning items:
+Saif returned Courage To Be Disliked; late fee: Rs 6
+Could not return: 'Ice Age' was not borrowed by Vinkle.
+
+Availability and encapsulation:
+Direct access to book.__available raises AttributeError.
+Book available via is_available(): True
+
+Total items created: 4
